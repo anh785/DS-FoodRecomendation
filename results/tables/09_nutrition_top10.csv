@@ -1,0 +1,51 @@
+﻿goal,rank,food_id,dish_name,nutrition_score,calories,fat,fiber,sugar,protein,energy_flag
+low_calories,1,105,Lẩu đuôi heo tiêu xanh,0.999,180.0,40.0,10.0,14.0,18.0,True
+low_calories,2,834,Cuốn cá xốt xoài,0.999,180.0,14.0,8.0,15.0,25.0,True
+low_calories,3,1485,Chè Thưng,0.999,180.0,34.0,10.0,22.0,18.0,True
+low_calories,4,1816,Sữa Chua Mít,0.999,180.0,15.0,8.0,10.0,24.0,True
+low_calories,5,1876,Đậu Bắp Nấm Hương Kho Tiêu,0.999,180.0,17.0,10.0,29.0,6.0,True
+low_calories,6,3235,Bánh Flan Phô Mai Béo Thơm,0.999,180.0,26.0,4.0,18.0,24.0,True
+low_calories,7,3475,Bánh Bao Lava Sầu Riêng,0.999,180.0,27.0,9.0,18.0,10.0,True
+low_calories,8,3856,Thịt Heo Rừng Xào Sả Ớt,0.999,180.0,35.0,6.0,12.0,32.0,True
+low_calories,9,650,Khổ qua chiên me cay,0.99675,181.0,16.0,5.0,27.0,11.0,True
+low_calories,10,821,Mì trường thọ,0.99675,181.0,39.0,4.0,19.0,10.0,True
+high_protein,1,35,Canh ba rọi cuộn nấm,0.987,573.0,22.0,5.0,28.0,40.0,False
+high_protein,2,66,Lẩu nấm đầu cá hồi,0.987,201.0,12.0,9.0,23.0,40.0,True
+high_protein,3,87,Pancake Custard Trứng,0.987,528.0,27.0,5.0,13.0,40.0,False
+high_protein,4,89,Viên xôi chiên,0.987,558.0,21.0,8.0,25.0,40.0,False
+high_protein,5,106,Bún bì căn,0.987,518.0,18.0,8.0,30.0,40.0,False
+high_protein,6,131,Cá gáy chiên xốt chanh sả,0.987,360.0,16.0,4.0,23.0,40.0,True
+high_protein,7,155,Hoành thánh nhân đậu chiên,0.987,546.0,24.0,6.0,29.0,40.0,False
+high_protein,8,161,Cá trứng chiên giòn,0.987,353.0,32.0,10.0,10.0,40.0,True
+high_protein,9,266,Gỏi xoài tôm sả,0.987,382.0,22.0,9.0,12.0,40.0,True
+high_protein,10,304,Canh bông bí nấm kim châm,0.987,585.0,25.0,9.0,30.0,40.0,False
+high_fiber,1,9,Ếch xào chua ngọt,0.9395,494.0,35.0,10.0,14.0,27.0,False
+high_fiber,2,25,Lẩu ốc thả,0.9395,368.0,36.0,10.0,24.0,9.0,True
+high_fiber,3,45,Má heo nướng táo,0.9395,393.0,34.0,10.0,17.0,5.0,True
+high_fiber,4,60,Sụn gà rang lá cà ri cay,0.9395,254.0,26.0,10.0,27.0,19.0,True
+high_fiber,5,92,Salad cam tình yêu,0.9395,266.0,14.0,10.0,29.0,24.0,True
+high_fiber,6,94,Chả chay rim ngũ vị,0.9395,275.0,14.0,10.0,25.0,35.0,True
+high_fiber,7,96,Ếch om tỏi,0.9395,256.0,36.0,10.0,29.0,22.0,True
+high_fiber,8,98,Cá hồi xốt cà ri me,0.9395,355.0,35.0,10.0,24.0,18.0,True
+high_fiber,9,105,Lẩu đuôi heo tiêu xanh,0.9395,180.0,40.0,10.0,14.0,18.0,True
+high_fiber,10,107,Chả đùm dê,0.9395,435.0,35.0,10.0,14.0,25.0,True
+low_sugar,1,11,Bánh rán hương mùa hè,0.97513,431.0,35.0,9.0,10.0,15.0,False
+low_sugar,2,19,Cháo hàu sữa đậu xanh,0.97513,384.0,31.0,5.0,10.0,9.0,False
+low_sugar,3,29,Mì ý xốt nấm,0.97513,333.0,36.0,6.0,10.0,18.0,True
+low_sugar,4,49,Hủ tíu chay,0.97513,364.0,37.0,8.0,10.0,18.0,True
+low_sugar,5,55,Heo kho tàu,0.97513,514.0,34.0,5.0,10.0,17.0,False
+low_sugar,6,67,Cơm chiên cá mặn,0.97513,354.0,23.0,4.0,10.0,34.0,True
+low_sugar,7,68,Bánh quẩy nhồi chả tôm,0.97513,358.0,28.0,9.0,10.0,11.0,False
+low_sugar,8,81,Lẩu chem chép tía tô,0.97513,541.0,37.0,8.0,10.0,8.0,False
+low_sugar,9,124,Cá lăng kho củ nén,0.97513,358.0,31.0,9.0,10.0,5.0,False
+low_sugar,10,133,Cơm chiên cá mặn chay,0.97513,277.0,25.0,6.0,10.0,11.0,True
+balanced_mix,1,3298,Bánh Bột Lọc Gói Lá Chuối,0.89427,183.0,11.0,9.0,10.0,31.0,True
+balanced_mix,2,1523,BúN Tôm HảI PhòNg,0.89115,267.0,10.0,9.0,11.0,38.0,True
+balanced_mix,3,569,Salad cua thanh,0.8854,234.0,12.0,10.0,15.0,39.0,True
+balanced_mix,4,2306,Lòng Gà Xào Sả Ớt,0.87495,299.0,12.0,10.0,13.0,39.0,True
+balanced_mix,5,1735,Khoai Tây Bọc Phô Mai Chiên,0.87475,217.0,13.0,9.0,12.0,36.0,True
+balanced_mix,6,1760,Bánh Bao Lá Dứa Nhân Thịt,0.8738,275.0,14.0,10.0,13.0,39.0,True
+balanced_mix,7,2890,Dưa Leo Xào Nấm,0.87128,204.0,18.0,10.0,14.0,39.0,True
+balanced_mix,8,2981,Mì Xào Rau Củ Chay,0.85948,248.0,11.0,10.0,13.0,31.0,True
+balanced_mix,9,3282,Ếch Xào Sả Ớt,0.85793,318.0,13.0,10.0,12.0,37.0,False
+balanced_mix,10,2298,Mề Gà Xào Sả Ớt Cay,0.85352,237.0,11.0,9.0,14.0,35.0,True

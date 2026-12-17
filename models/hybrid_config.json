@@ -1,0 +1,42 @@
+{
+  "method": "Weighted Hybrid",
+  "formula": "H_g(u, i) = alpha * P(u, i) + (1 - alpha) * N_g(i)",
+  "preference_model": "Item-CF",
+  "nutrition_method": "percentile",
+  "goals": [
+    "low_calories",
+    "high_protein",
+    "high_fiber",
+    "low_sugar",
+    "balanced_mix"
+  ],
+  "alpha_grid": [
+    0.0,
+    0.2,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.85,
+    0.9,
+    0.925,
+    0.95,
+    0.975,
+    0.99,
+    1.0
+  ],
+  "n_alpha_values": 14,
+  "n_alpha_goal_combinations": 70,
+  "selection_rule": "Maximize J(alpha) = 0.5 * R_P(alpha) + 0.5 * G_N(alpha) over interior 0 < alpha < 1",
+  "selected_alpha": 0.2,
+  "validation_summary_at_selected_alpha": {
+    "mean_ndcg@10": 0.2700533869163858,
+    "mean_precision@10": 0.2708910891089109,
+    "mean_recall@10": 0.037426295241673804,
+    "mean_nutr@10": 0.9283206930693071,
+    "R_P": 0.8795823958261595,
+    "G_N": 0.999492435454215,
+    "J_score": 0.9395374156401872
+  }
+}

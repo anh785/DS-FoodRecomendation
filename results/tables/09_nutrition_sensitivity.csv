@@ -1,0 +1,7 @@
+﻿Scenario,Spearman_vs_Baseline,Top10_Overlap,Top10_Cal,Top10_Prot,Top10_Fiber,Top10_Sugar,Top10_Fat
+equal_baseline (0.20 each),1.0,10,248.2,36.4,9.6,12.7,12.5
+focus_calories (0.40),0.876,6,211.0,34.6,9.1,12.4,14.4
+focus_protein (0.40),0.8806,7,263.2,37.9,9.4,12.7,13.2
+focus_fiber (0.40),0.8806,8,252.0,35.6,9.8,12.5,13.1
+focus_sugar (0.40),0.8756,6,253.0,32.9,9.5,11.1,12.8
+focus_fat (0.40),0.8766,8,258.6,35.8,9.5,12.5,11.6

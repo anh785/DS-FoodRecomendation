@@ -1,0 +1,76 @@
+{
+  "selected_method": "percentile",
+  "methods_compared": [
+    "minmax",
+    "percentile"
+  ],
+  "attributes": [
+    "calories",
+    "fat",
+    "fiber",
+    "sugar",
+    "protein"
+  ],
+  "goals": {
+    "low_calories": {
+      "label": "Giam calories",
+      "directions": {
+        "calories": "lower"
+      },
+      "weights": {
+        "calories": 1.0
+      }
+    },
+    "high_protein": {
+      "label": "Tang protein",
+      "directions": {
+        "protein": "higher"
+      },
+      "weights": {
+        "protein": 1.0
+      }
+    },
+    "high_fiber": {
+      "label": "Tang chat xo (fiber)",
+      "directions": {
+        "fiber": "higher"
+      },
+      "weights": {
+        "fiber": 1.0
+      }
+    },
+    "low_sugar": {
+      "label": "Giam duong (sugar)",
+      "directions": {
+        "sugar": "lower"
+      },
+      "weights": {
+        "sugar": 1.0
+      }
+    },
+    "balanced_mix": {
+      "label": "Can bang tong hop (5 thuoc tinh)",
+      "directions": {
+        "calories": "lower",
+        "fat": "lower",
+        "fiber": "higher",
+        "sugar": "lower",
+        "protein": "higher"
+      },
+      "weights": {
+        "calories": 0.2,
+        "fat": 0.2,
+        "fiber": 0.2,
+        "sugar": 0.2,
+        "protein": 0.2
+      }
+    }
+  },
+  "n_catalog_items": 4000,
+  "selection_rationale": "Percentile Rank cho tương quan thứ hạng > 0.99 với Min-Max, đồng thời kháng ngoại lệ, bất biến theo thang đo đơn điệu, xử lý ties minh bạch và tạo độ phân tán đồng đều giữa 5 thuộc tính.",
+  "data_limitations": [
+    "Chưa xác minh cơ sở khẩu phần (100g hay 1 phần ăn).",
+    "2032/4000 món (50.80%) có E_est > calories.",
+    "Điểm Nutrition Score chỉ phản ánh mức độ khớp thuộc tính tương đối trong catalog, không phải tư vấn dinh dưỡng lâm sàng."
+  ]
+}
