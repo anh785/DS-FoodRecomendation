@@ -1,0 +1,41 @@
+{
+  "model_family": "Memory-based CBF",
+  "n_configs_evaluated": 20,
+  "near_tie_count": 2,
+  "best_params": {
+    "representation": "tfidf_bi_core",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "field_weights": {
+      "dish_name": 0.3,
+      "ingredients": 0.5,
+      "cooking_method": 0.2
+    },
+    "k": 10,
+    "prediction": "weighted_avg",
+    "fallback": "global_mean"
+  },
+  "validation_metrics": {
+    "ndcg@5": 0.29525908398207706,
+    "ndcg@10": 0.2901827337570561,
+    "ndcg@20": 0.27760213197529,
+    "precision@10": 0.2900990099009901,
+    "recall@10": 0.04026404689633146,
+    "rmse": 1.6516117405547535,
+    "mae": 1.4059446256553356,
+    "coverage_before_fallback": 1.0,
+    "coverage_after_fallback": 1.0,
+    "fallback_rate": 0.0,
+    "clip_rate": 0.0,
+    "per_user_ndcg10_std": 0.1625190744778967
+  },
+  "best_rmse_reference": {
+    "representation": "tfidf_bi_core",
+    "k": 120,
+    "prediction": "weighted_avg",
+    "rmse": 1.5795675843844657,
+    "ndcg@10": 0.26711067552765444
+  }
+}

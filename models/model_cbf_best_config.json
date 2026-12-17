@@ -1,0 +1,42 @@
+{
+  "model_family": "Model-based CBF (Ridge)",
+  "n_configs_evaluated": 14,
+  "near_tie_count": 1,
+  "best_params": {
+    "representation": "tfidf_bi_ing_heavy",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "field_weights": {
+      "dish_name": 0.2,
+      "ingredients": 0.45,
+      "dish_tags": 0.15,
+      "dish_type": 0.1,
+      "description": 0.05,
+      "cooking_method": 0.05
+    },
+    "alpha": 1.0,
+    "fit_intercept": true
+  },
+  "validation_metrics": {
+    "ndcg@5": 0.28338467301488124,
+    "ndcg@10": 0.2755754522340516,
+    "ndcg@20": 0.2764837231941837,
+    "precision@10": 0.2683168316831683,
+    "recall@10": 0.03715676615647748,
+    "rmse": 1.6225166653869734,
+    "mae": 1.3904332730671944,
+    "coverage_before_fallback": 1.0,
+    "coverage_after_fallback": 1.0,
+    "fallback_rate": 0.0,
+    "clip_rate": 0.0,
+    "per_user_ndcg10_std": 0.16130592320853016
+  },
+  "best_rmse_reference": {
+    "representation": "tfidf_bi_ing_heavy",
+    "alpha": 300.0,
+    "rmse": 1.573952522473271,
+    "ndcg@10": 0.26937610713365034
+  }
+}

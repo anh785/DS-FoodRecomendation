@@ -1,0 +1,38 @@
+{
+  "selected_model": "Item-CF",
+  "model_group": "CF",
+  "selection_rule": "coverage>=0.95 -> max NDCG@10 (near_tie_delta=0.005) -> Precision@10 (3dp) -> Recall@10 (4dp) -> RMSE (4dp) -> NDCG@10 -> simplicity",
+  "near_tie_candidates": [
+    "Item-CF"
+  ],
+  "preference_score_formula": "P(u, i) = clip(pred_rating, 0, 5) / 5",
+  "best_params": {
+    "similarity": "pearson",
+    "prediction": "weighted_avg",
+    "positive_only": true,
+    "k": 120,
+    "min_overlap": 5,
+    "shrinkage": 0.0,
+    "fallback": "global_mean"
+  },
+  "validation_metrics": {
+    "ndcg@5": 0.3182760883557355,
+    "ndcg@10": 0.30702454732820633,
+    "ndcg@20": 0.29052407833036586,
+    "precision@10": 0.298019801980198,
+    "recall@10": 0.041485531832039756,
+    "rmse": 1.5808551750225242,
+    "mae": 1.3658735205373598,
+    "coverage_before_fallback": 1.0,
+    "coverage_after_fallback": 1.0,
+    "fallback_rate": 0.0,
+    "clip_rate": 0.0,
+    "user_ndcg10_std": 0.14849554182528732
+  },
+  "pref_score_stats_val": {
+    "min": 0.3664588623719122,
+    "mean": 0.4999500170444346,
+    "std": 0.02940815521616189,
+    "max": 0.6217236189183704
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "model_family": "Biased SVD",
+  "n_configs_evaluated": 24,
+  "near_tie_count": 3,
+  "best_params": {
+    "n_factors": 8,
+    "reg": 0.02,
+    "lr": 0.005,
+    "n_epochs": 25,
+    "batch_size": 512,
+    "init_std": 0.05,
+    "seed": 42
+  },
+  "validation_metrics": {
+    "ndcg@5": 0.2440116816180572,
+    "ndcg@10": 0.2679778305745577,
+    "ndcg@20": 0.27265572771117286,
+    "precision@10": 0.2742574257425742,
+    "recall@10": 0.03798395077676345,
+    "rmse": 1.7001688411694462,
+    "mae": 1.4380565294023542,
+    "coverage_before_fallback": 1.0,
+    "coverage_after_fallback": 1.0,
+    "fallback_rate": 0.0,
+    "clip_rate": 7.301401869158878e-05,
+    "per_user_ndcg10_std": 0.1602335108384846
+  },
+  "best_rmse_reference": {
+    "n_factors": 64,
+    "reg": 0.05,
+    "lr": 0.002,
+    "n_epochs": 25,
+    "rmse": 1.5898209588600885,
+    "ndcg@10": 0.23931287785386826
+  }
+}
