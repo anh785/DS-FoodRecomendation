@@ -1,0 +1,168 @@
+{
+  "project": {
+    "course": "DS300 - He khuyen nghi",
+    "title": "He khuyen nghi mon an Viet Nam ca nhan hoa ket hop so thich nguoi dung va muc tieu dinh duong",
+    "dataset": "ViFoodRec"
+  },
+  "paths": {
+    "raw_foods": "data/raw/foods.csv",
+    "raw_ratings": "data/raw/ratings.csv",
+    "processed_dir": "data/processed",
+    "notebooks_dir": "notebooks",
+    "src_dir": "src",
+    "models_dir": "models",
+    "tables_dir": "results/tables",
+    "figures_dir": "results/figures",
+    "report_dir": "report"
+  },
+  "reproducibility": {
+    "random_seed": 42,
+    "svd_seeds": [
+      42,
+      43,
+      44
+    ],
+    "positive_control_seeds": [
+      101,
+      202,
+      303
+    ]
+  },
+  "data": {
+    "user_col": "userId",
+    "item_col": "foodId",
+    "food_id_col": "food_id",
+    "rating_col": "rating",
+    "rating_min": 0.0,
+    "rating_max": 5.0,
+    "rating_step": 0.5,
+    "zero_is_valid_rating": true,
+    "nutrition_columns": [
+      "calories",
+      "fat",
+      "fiber",
+      "sugar",
+      "protein"
+    ],
+    "text_columns": [
+      "dish_name",
+      "description",
+      "dish_type",
+      "ingredients",
+      "cooking_method",
+      "dish_tags"
+    ]
+  },
+  "split": {
+    "strategy": "per_user_random",
+    "train_ratio": 0.7,
+    "val_ratio": 0.15,
+    "test_ratio": 0.15,
+    "seed": 42
+  },
+  "evaluation": {
+    "primary_metric": "ndcg@10",
+    "secondary_ranking_metrics": [
+      "precision@10",
+      "recall@10"
+    ],
+    "rating_metrics": [
+      "rmse",
+      "mae"
+    ],
+    "primary_rating_metric": "rmse",
+    "k_primary": 10,
+    "k_sensitivity": [
+      5,
+      10,
+      20
+    ],
+    "relevance_threshold": 4.0,
+    "candidate_policy": "held_out_rated",
+    "tie_breaking": "seeded_hash_then_food_id",
+    "tie_break_seed": 42,
+    "bootstrap_n": 1000,
+    "bootstrap_seed": 2026,
+    "refit_on_train_val_for_test": true
+  },
+  "model_selection": {
+    "primary_criterion": "val_ndcg@10",
+    "near_tie_delta": 0.005,
+    "secondary_criteria": [
+      "val_precision@10",
+      "val_recall@10",
+      "val_rmse",
+      "stability",
+      "model_complexity"
+    ]
+  },
+  "nutrition_goals": {
+    "low_calories": {
+      "label": "Giam calories",
+      "directions": {
+        "calories": "lower"
+      },
+      "weights": {
+        "calories": 1.0
+      }
+    },
+    "high_protein": {
+      "label": "Tang protein",
+      "directions": {
+        "protein": "higher"
+      },
+      "weights": {
+        "protein": 1.0
+      }
+    },
+    "high_fiber": {
+      "label": "Tang chat xo (fiber)",
+      "directions": {
+        "fiber": "higher"
+      },
+      "weights": {
+        "fiber": 1.0
+      }
+    },
+    "low_sugar": {
+      "label": "Giam duong (sugar)",
+      "directions": {
+        "sugar": "lower"
+      },
+      "weights": {
+        "sugar": 1.0
+      }
+    },
+    "balanced_mix": {
+      "label": "Can bang tong hop (5 thuoc tinh)",
+      "directions": {
+        "calories": "lower",
+        "fat": "lower",
+        "fiber": "higher",
+        "sugar": "lower",
+        "protein": "higher"
+      },
+      "weights": {
+        "calories": 0.2,
+        "fat": 0.2,
+        "fiber": 0.2,
+        "sugar": 0.2,
+        "protein": 0.2
+      }
+    }
+  },
+  "selected": {
+    "preference_model": "Item-CF",
+    "preference_params": {
+      "similarity": "pearson",
+      "prediction": "weighted_avg",
+      "positive_only": true,
+      "k": 120,
+      "min_overlap": 5,
+      "shrinkage": 0.0,
+      "fallback": "global_mean"
+    },
+    "nutrition_method": "percentile",
+    "hybrid_alpha": 0.2
+  }
+}
