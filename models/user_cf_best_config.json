@@ -1,0 +1,42 @@
+{
+  "model_family": "User-CF",
+  "n_configs_evaluated": 29,
+  "selection_rule": "max NDCG@10 with near_tie_delta=0.005 -> Precision@10 (3dp) -> Recall@10 (4dp) -> RMSE (4dp) -> NDCG@10 -> simplicity",
+  "clipping_policy": "clip_to_[0,5]_before_rmse_mae_and_ranking",
+  "best_params": {
+    "similarity": "pearson",
+    "prediction": "mean_centered",
+    "positive_only": false,
+    "k": 40,
+    "min_overlap": 5,
+    "shrinkage": 0.0,
+    "fallback": "global_mean"
+  },
+  "validation_metrics": {
+    "ndcg@5": 0.2819143558026058,
+    "ndcg@10": 0.2779873327249399,
+    "ndcg@20": 0.2679124489918075,
+    "precision@10": 0.2742574257425742,
+    "recall@10": 0.037911797654437834,
+    "rmse": 1.61251746156081,
+    "mae": 1.3853347628815986,
+    "coverage_before_fallback": 1.0,
+    "coverage_after_fallback": 1.0,
+    "fallback_rate": 0.0,
+    "clip_rate": 0.0,
+    "per_user_ndcg10_std": 0.1548228263853278
+  },
+  "best_rmse_reference": {
+    "params": {
+      "similarity": "cosine",
+      "prediction": "weighted_avg",
+      "positive_only": true,
+      "k": 40,
+      "min_overlap": 5,
+      "shrinkage": 0.0,
+      "fallback": "global_mean"
+    },
+    "rmse": 1.5999272492522465,
+    "ndcg@10": 0.24306691203472708
+  }
+}

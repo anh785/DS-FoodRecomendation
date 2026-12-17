@@ -1,0 +1,42 @@
+{
+  "model_family": "Item-CF",
+  "n_configs_evaluated": 33,
+  "selection_rule": "max NDCG@10 with near_tie_delta=0.005 -> Precision@10 (3dp) -> Recall@10 (4dp) -> RMSE (4dp) -> NDCG@10 -> simplicity",
+  "clipping_policy": "clip_to_[0,5]_before_rmse_mae_and_ranking",
+  "best_params": {
+    "similarity": "pearson",
+    "prediction": "weighted_avg",
+    "positive_only": true,
+    "k": 120,
+    "min_overlap": 5,
+    "shrinkage": 0.0,
+    "fallback": "global_mean"
+  },
+  "validation_metrics": {
+    "ndcg@5": 0.3182760883557355,
+    "ndcg@10": 0.30702454732820633,
+    "ndcg@20": 0.29052407833036586,
+    "precision@10": 0.298019801980198,
+    "recall@10": 0.041485531832039756,
+    "rmse": 1.5808551750225242,
+    "mae": 1.3658735205373598,
+    "coverage_before_fallback": 1.0,
+    "coverage_after_fallback": 1.0,
+    "fallback_rate": 0.0,
+    "clip_rate": 0.0,
+    "per_user_ndcg10_std": 0.14849554182528732
+  },
+  "best_rmse_reference": {
+    "params": {
+      "similarity": "cosine",
+      "prediction": "weighted_avg",
+      "positive_only": true,
+      "k": 120,
+      "min_overlap": 3,
+      "shrinkage": 0.0,
+      "fallback": "global_mean"
+    },
+    "rmse": 1.5795026323848258,
+    "ndcg@10": 0.24688575557895814
+  }
+}
