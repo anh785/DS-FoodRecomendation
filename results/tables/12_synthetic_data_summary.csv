@@ -1,0 +1,4 @@
+﻿Partition,Rows,Users,Items,Mean_Rating,Std_Rating,Zero_Ratings,Positive_>=4_%,TV_vs_Real
+Train,127840,101,4000,2.501,1.5797,11586,27.2,0.00263
+Validation,27392,101,3996,2.5091,1.5767,2419,27.33,0.00796
+Test,27399,101,3999,2.503,1.5792,2517,27.13,0.01456

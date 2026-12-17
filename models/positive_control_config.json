@@ -1,0 +1,20 @@
+{
+  "seed": 101,
+  "n_groups": 4,
+  "mechanism": "4x4 cyclic user-item groups, d=(b-a) mod 4, q=(d+U[0,1))/4 mapped via real Train empirical CDF",
+  "models_evaluated": [
+    "Item-CF",
+    "User-CF",
+    "Biased SVD",
+    "Bias Baseline",
+    "Global Mean",
+    "Random (seed=42)"
+  ],
+  "tv_distance_train": 0.002628285356695889,
+  "tv_distance_test": 0.014562575276469952,
+  "random_5seed_syn_ndcg10": {
+    "mean": 0.2619981435693846,
+    "std": 0.015855538857849908
+  },
+  "runtime_seconds": 5.84
+}
