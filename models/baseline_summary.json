@@ -1,0 +1,28 @@
+{
+  "best_ranking_baseline": {
+    "model": "Global Mean",
+    "ndcg@10": 0.2798422722119071,
+    "precision@10": 0.27722772277227725,
+    "recall@10": 0.038618167844673784
+  },
+  "best_rmse_baseline": {
+    "model": "Global Mean",
+    "rmse": 1.573563367328019,
+    "mae": 1.354370707742063
+  },
+  "bias_baseline_best_params": {
+    "reg": 1.0,
+    "n_iters": 20
+  },
+  "random_5seed_ndcg10": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "mean": 0.2655648025473923,
+    "std": 0.015297763162816358
+  }
+}
