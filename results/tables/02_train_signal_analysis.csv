@@ -1,0 +1,5 @@
+﻿Chỉ số tín hiệu (Train),Train thực,"Shuffle Control (mean ± std, 10 lần)"
+Std(User Mean Rating),0.04386,0.04378 ± 0.00242
+Std(Item Mean Rating),0.28205,0.28345 ± 0.00276
+RMS Pearson User-User (overlap >= 30),0.05058,0.05025 ± 0.00066
+"RMS Pearson Item-Item (2.000 cặp mẫu, overlap >= 15)",0.25104,Tham chiếu độc lập (kỳ vọng ~1/sqrt(overlap))

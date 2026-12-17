@@ -1,0 +1,13 @@
+﻿Hạng mục kiểm tra,Giá trị
+Số dòng foods.csv,"4,000"
+Số food_id trùng lặp trong foods.csv,0
+Số dòng ratings.csv (gốc),"182,678"
+Số bản ghi mồ côi (orphan foodId),47 (IDs: [4000])
+"Số cặp (userId, foodId) trùng lặp",0
+"Số rating ngoài lưới [0.0..5.0, bước 0.5]",0
+Số lượng rating = 0.0 (hợp lệ),"16,509 (9.04%)"
+Số tương tác hợp lệ sau đối chiếu khóa,"182,631"
+Số user / Số item catalog / Số item có rating,"101 / 4,000 / 4,000"
+Mật độ ma trận rating (linked),45.21%
+Số món trùng tên chuẩn hóa (norm_name),294 món (137 nhóm)
+Số món trùng cả tên + nguyên liệu + cách nấu,8 món (4 nhóm)
